@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Order A Cake!</title>
+</head>
+<body class="order-page">
+    <div class="page">
+        <div class="header">
+            <h1>Order A Cake!</h1>
+            <p>Welcome to our cake ordering page!</p>
+            <p id="welcome-message" class="welcome-message"></p>
+        </div>
+
+        <div class="content">
+            <div class="options-panel">
+                <div class="option-row">
+                    <label for="size">Choose a size:</label>
+                    <select id="size" name="size">
+                        <option value="small" data-price="10">4 Inches - RMY10</option>
+                        <option value="medium" data-price="15">6 Inches - RMY15</option>
+                        <option value="large" data-price="20">8 Inches - RMY20</option>
+                        <option value="large" data-price="30">10 Inches - RMY30</option>
+                    </select>
+                </div>
+
+                <div class="option-row">
+                    <label for="cake">Choose a cake:</label>
+                    <select id="cake" name="cake">
+                        <option value="chocolate" data-price="15" data-image="images/chocolate.png">🍫 Chocolate Cake - RMY15</option>
+                        <option value="vanilla" data-price="12" data-image="images/vanilla.png">🍦 Vanilla Cake - RMY12</option>
+                        <option value="redvelvet" data-price="18" data-image="images/redvelvet.png">❤️ Red Velvet Cake - RMY18</option>
+                        <option value="plain" data-price="0" data-image="images/plain.png">🧁 Plain - RMY0</option>
+                    </select>
+                </div>
+
+                <div class="option-row">
+                    <label for="frosting">Choose frosting:</label>
+                    <select id="frosting" name="frosting">
+                        <option value="whipped cream" data-price="4" data-image="images/whippedcream.png">🥄 Whipped Cream - RMY4</option>
+                        <option value="buttercream" data-price="5" data-image="images/buttercream.png">🧈 Buttercream - RMY5</option>
+                        <option value="ganache" data-price="6" data-image="images/ganache.png">🍫 Ganache - RMY6</option>
+                        <option value="plain" data-price="0" data-image="images/plain.png">✨ Plain - RMY0</option>
+                    </select>
+                </div>
+
+                <div class="option-row">
+                    <label for="toppings">Choose toppings:</label>
+                    <select id="toppings" name="toppings">
+                        <option value="sprinkles" data-price="3" data-image="images/sprinkles.png">🌈 Sprinkles - RMY3</option>
+                        <option value="flowers" data-price="5" data-image="images/flowers.png">🌸 Flowers - RMY5</option>
+                        <option value="plain" data-price="0" data-image="images/plain.png">🌿 Plain - RMY0</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="preview-panel">
+                <div class="preview-box">
+                    <img id="cake-preview" src="" alt="Cake Preview">
+                    <img id="frosting-preview" src="" alt="Frosting Preview">
+                    <img id="toppings-preview" src="" alt="Toppings Preview">
+                </div>
+
+                <div class="total-row">
+                    <strong id="total">Total: RMY0.00</strong>
+                    <button id="submit-btn" type="button">Submit Order</button>
+                    <a class="back-link" href="index.html">Back to start</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
